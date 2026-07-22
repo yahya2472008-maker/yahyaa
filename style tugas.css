@@ -1,0 +1,310 @@
+/* ===================================
+   PENGATURAN DASAR
+=================================== */
+
+html {
+    font-size: 16px;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background: #f5f7ff;
+    color: #333;
+    font-family: Arial, sans-serif;
+    line-height: 1.6;
+}
+
+
+/* ===================================
+   HEADER (Flexbox)
+=================================== */
+
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+
+    padding: 1.5rem 5%;
+
+    background: #ffffff;
+    border-bottom: 1px solid #ddd;
+}
+
+.logo h2 {
+    color: #2166ff;
+}
+
+nav {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 1.5rem;
+}
+
+nav a {
+    color: #333;
+    text-decoration: none;
+    font-size: 1rem;
+    transition: 0.3s;
+}
+
+nav a:hover {
+    color: #2166ff;
+}
+
+
+/* ===================================
+   HERO SECTION (Flexbox)
+=================================== */
+
+.hero {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+
+    min-height: 80vh;
+
+    padding: 4rem 5%;
+}
+
+.hero-text {
+    width: 100%;
+    text-align: center;
+}
+
+.hero-text h1 {
+    margin-bottom: 1rem;
+    font-size: 8vw;
+}
+
+.hero-text p {
+    margin-bottom: 2rem;
+    font-size: 1rem;
+}
+
+.hero-image {
+    width: 100%;
+    text-align: center;
+}
+
+.hero-image img {
+    width: 100%;
+    max-width: 700px;
+
+    border: 1px solid #ddd;
+    border-radius: 0.5rem;
+}
+
+
+/* ===================================
+   BUTTON
+=================================== */
+
+.btn {
+    display: inline-block;
+
+    padding: 1rem 2rem;
+
+    background: #2166ff;
+    color: white;
+
+    text-decoration: none;
+    border-radius: 0.5rem;
+
+    transition: 0.3s;
+}
+
+.btn:hover {
+    background: #184fd4;
+}
+
+
+/* ===================================
+   COMPANY LOGO (Flexbox)
+=================================== */
+
+.company {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+
+    gap: 2rem;
+
+    padding: 3rem 5%;
+
+    background: white;
+}
+
+.company img {
+    width: 35%;
+    max-width: 120px;
+}
+
+
+/* ===================================
+   FEATURES (Grid)
+=================================== */
+
+.features {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 2rem;
+
+    width: 90%;
+    margin: 4rem auto;
+}
+
+.card {
+    padding: 2em;
+
+    background: white;
+
+    border: 1px solid #ddd;
+    border-radius: 0.5rem;
+
+    text-align: center;
+}
+
+.card h3 {
+    margin-bottom: 1rem;
+}
+
+.card p {
+    color: #666;
+}
+
+
+/* ===================================
+   CALL TO ACTION
+=================================== */
+
+.cta {
+    width: 90%;
+
+    margin: 4rem auto;
+    padding: 3rem;
+
+    background: #2166ff;
+    color: white;
+
+    text-align: center;
+    border-radius: 0.5rem;
+}
+
+.cta h2 {
+    margin-bottom: 1rem;
+}
+
+.cta p {
+    margin-bottom: 2rem;
+}
+
+
+/* ===================================
+   PRICING (Grid)
+=================================== */
+
+.pricing {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 2rem;
+
+    width: 90%;
+    margin: 4rem auto;
+}
+
+.price {
+    padding: 2em;
+
+    background: #1b2145;
+    color: white;
+
+    text-align: center;
+
+    border-radius: 0.5rem;
+}
+
+.price h1 {
+    margin: 1rem 0;
+    font-size: 2.5rem;
+}
+
+.price p {
+    margin-bottom: 1rem;
+}
+
+
+/* ===================================
+   FOOTER
+=================================== */
+
+footer {
+    padding: 1.5rem;
+
+    background: #10193a;
+    color: white;
+
+    text-align: center;
+}
+
+
+/* ===================================
+   TABLET (>=768px)
+=================================== */
+
+@media (min-width: 768px) {
+
+    .hero-text h1 {
+        font-size: 4vw;
+    }
+
+    .company img {
+        width: 18%;
+    }
+
+    .features {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .pricing {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+}
+
+
+/* ===================================
+   DESKTOP / LAPTOP (>=1024px)
+=================================== */
+
+@media (min-width: 1024px) {
+
+    .hero {
+        justify-content: space-between;
+    }
+
+    .hero-text {
+        width: 45%;
+        text-align: left;
+    }
+
+    .hero-image {
+        width: 50%;
+    }
+
+    .features {
+        grid-template-columns: repeat(4, 1fr);
+    }
+
+    .pricing {
+        grid-template-columns: repeat(3, 1fr);
+    }
+
+}
