@@ -1,0 +1,118 @@
+/* Mengatur seluruh halaman */
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #f5f7ff;
+    text-align: center;
+}
+
+/* Header */
+
+header {
+    background: white;
+    padding: 20px;
+}
+
+nav {
+    margin-top: 10px;
+}
+
+nav a {
+    text-decoration: none;
+    color: black;
+    margin: 15px;
+}
+
+/* Hero */
+
+.hero {
+    padding: 60px;
+}
+
+.hero h1 {
+    font-size: 45px;
+}
+
+.hero p {
+    color: gray;
+}
+
+.hero img {
+    width: 80%;
+    border-radius: 10px;
+}
+
+/* Tombol */
+
+.btn {
+    display: inline-block;
+    margin-top: 20px;
+    padding: 12px 25px;
+    background: #2166ff;
+    color: white;
+    text-decoration: none;
+    border-radius: 5px;
+}
+
+/* Logo */
+
+.logo {
+    background: white;
+    padding: 30px;
+}
+
+.logo img {
+    margin: 20px;
+}
+
+/* Features */
+
+.features {
+    padding: 60px;
+}
+
+.card {
+    display: inline-block;
+    width: 220px;
+    margin: 10px;
+    padding: 20px;
+    background: white;
+    border-radius: 8px;
+    vertical-align: top;
+}
+
+/* CTA */
+
+.cta {
+    margin: 50px;
+    padding: 50px;
+    background: #2166ff;
+    color: white;
+    border-radius: 10px;
+}
+
+/* Pricing */
+
+.pricing {
+    padding: 60px;
+}
+
+.price {
+    display: inline-block;
+    width: 220px;
+    margin: 15px;
+    padding: 20px;
+    background: #1b2145;
+    color: white;
+    border-radius: 10px;
+    vertical-align: top;
+}
+
+/* Footer */
+
+footer {
+    padding: 20px;
+    background: #10193a;
+    color: white;
+}

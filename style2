@@ -1,0 +1,173 @@
+/* ==========================
+   Pengaturan Dasar
+========================== */
+
+html {
+    font-size: 16px;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #f5f7ff;
+    text-align: center;
+}
+
+/* ==========================
+   Header
+========================== */
+
+header {
+    background: white;
+    padding: 2rem;
+}
+
+nav {
+    margin-top: 1rem;
+}
+
+nav a {
+    text-decoration: none;
+    color: black;
+    margin: 1rem;
+    font-size: 1rem;
+}
+
+/* ==========================
+   Hero
+========================== */
+
+.hero {
+    width: 100%;
+    min-height: 80vh;
+    padding-top: 4rem;
+    padding-bottom: 4rem;
+}
+
+.hero h1 {
+    font-size: 3rem;
+}
+
+.hero p {
+    font-size: 1.1rem;
+    color: gray;
+    width: 60%;
+    margin: 1rem auto;
+}
+
+.hero img {
+    width: 70%;
+    border-radius: 0.6rem;
+    border: 1px solid #ddd;
+}
+
+/* ==========================
+   Tombol
+========================== */
+
+.btn {
+    display: inline-block;
+    margin-top: 1.5rem;
+    padding: 0.8rem 1.8rem;
+    background: #2166ff;
+    color: white;
+    text-decoration: none;
+    border-radius: 0.4rem;
+}
+
+/* ==========================
+   Logo
+========================== */
+
+.logo {
+    background: white;
+    padding: 2rem;
+}
+
+.logo img {
+    width: 8%;
+    margin: 1em;
+}
+
+/* ==========================
+   Features
+========================== */
+
+.features {
+    width: 90%;
+    margin: auto;
+    padding: 4rem 0;
+}
+
+.card {
+    display: inline-block;
+    width: 22%;
+    background: white;
+    margin: 1em;
+    padding: 1.5em;
+    border: 1px solid #ddd;
+    border-radius: 0.5rem;
+    vertical-align: top;
+}
+
+.card h3 {
+    font-size: 1.3rem;
+}
+
+.card p {
+    font-size: 1rem;
+}
+
+/* ==========================
+   CTA
+========================== */
+
+.cta {
+    width: 80%;
+    margin: 4rem auto;
+    padding: 3rem;
+    background: #2166ff;
+    color: white;
+    border-radius: 0.6rem;
+}
+
+/* ==========================
+   Pricing
+========================== */
+
+.pricing {
+    width: 90%;
+    margin: auto;
+    padding: 4rem 0;
+}
+
+.price {
+    display: inline-block;
+    width: 25%;
+    margin: 1em;
+    padding: 2em;
+    background: #1b2145;
+    color: white;
+    border-radius: 0.6rem;
+    vertical-align: top;
+}
+
+.price h1 {
+    font-size: 2.5rem;
+}
+
+.price p {
+    font-size: 1rem;
+}
+
+/* ==========================
+   Footer
+========================== */
+
+footer {
+    margin-top: 3rem;
+    padding: 1.5rem;
+    background: #10193a;
+    color: white;
+    font-size: 0.9rem;
+}

@@ -1,0 +1,207 @@
+/* =======================
+   Dasar
+======================= */
+
+html{
+    font-size:16px;
+}
+
+body{
+    margin:0;
+    font-family:Arial,sans-serif;
+    background:#f5f7ff;
+}
+
+/* =======================
+   Header
+======================= */
+
+header{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+
+    padding:2rem 8%;
+    background:white;
+}
+
+header h2{
+    margin:0;
+}
+
+nav a{
+    text-decoration:none;
+    color:black;
+    margin-left:2rem;
+}
+
+/* =======================
+   Hero
+======================= */
+
+.hero{
+    min-height:80vh;
+    text-align:center;
+    padding:4rem 5%;
+}
+
+.hero h1{
+    font-size:4vw;
+}
+
+.hero p{
+    width:60%;
+    margin:auto;
+    font-size:1.1rem;
+    color:gray;
+}
+
+.hero img{
+    width:70%;
+    margin-top:2rem;
+    border:1px solid #ddd;
+    border-radius:10px;
+}
+
+/* =======================
+   Button
+======================= */
+
+.btn{
+    display:inline-block;
+    margin-top:2rem;
+    padding:1rem 2rem;
+    background:#2166ff;
+    color:white;
+    text-decoration:none;
+    border-radius:0.5rem;
+}
+
+/* =======================
+   Logo
+======================= */
+
+.logo{
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    flex-wrap:wrap;
+
+    gap:2rem;
+
+    padding:3rem;
+    background:white;
+}
+
+.logo img{
+    width:8%;
+}
+
+/* =======================
+   Features
+======================= */
+
+.features{
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    flex-wrap:wrap;
+
+    gap:2rem;
+
+    width:90%;
+
+    margin:auto;
+
+    padding:4rem 0;
+}
+
+.card{
+
+    width:20%;
+
+    background:white;
+
+    padding:1.5em;
+
+    border:1px solid #ddd;
+
+    border-radius:0.5rem;
+
+    text-align:center;
+}
+
+/* =======================
+   CTA
+======================= */
+
+.cta{
+    width:80%;
+    margin:4rem auto;
+    padding:3rem;
+    background:#2166ff;
+    color:white;
+    text-align:center;
+    border-radius:0.5rem;
+}
+
+/* =======================
+   Pricing
+======================= */
+
+.pricing{
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:flex-start;
+
+    flex-wrap:wrap;
+
+    gap:2rem;
+
+    width:90%;
+
+    margin:auto;
+
+    padding:4rem 0;
+}
+
+.price{
+
+    width:25%;
+
+    background:#1b2145;
+
+    color:white;
+
+    padding:2em;
+
+    border-radius:0.5rem;
+
+    text-align:center;
+}
+
+.price p{
+    color:#d9d9d9;
+}
+
+/* =======================
+   Footer
+======================= */
+
+footer{
+    background:#10193a;
+    color:white;
+    text-align:center;
+    padding:1.5rem;
+}
